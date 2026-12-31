@@ -7,7 +7,9 @@ notes.json    hand-written wording for closings we already know the story of
 state.json    the last results, so one bad load never counts as a closing
 updates.json  what the page shows
 
-A site counts as closed after two bad checks in a row, at least 75 minutes apart, and as open again the same way.
+Nothing changes on one bad load. After two bad checks in a row, at least 75 minutes apart, a site is listed as not
+working ("err"). It becomes "closed" when it has been that way for 20 hours, or when notes.json has the state's own
+notice ("c": 1, with the link to it in "l"). It counts as open again after two good checks in a row.
 Sites that never let an automatic check in are listed under "skip". Their entries only change by hand, in updates.json.
 """
 import concurrent.futures as cf
@@ -29,6 +31,7 @@ UA = 'Mozilla/5.0 (compatible; HURF-StatePayrollSetup/1.0; +https://state-payrol
 NOW = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
 TODAY = NOW.astimezone(ZoneInfo('America/New_York')).date()
 GAP = 75 * 60
+LONG = 20 * 3600
 
 SERVER = {500, 502, 503, 504, 520, 521, 522, 523, 524, 530}
 DOWN = re.compile(r'(temporarily|currently|is|are) (unavailable|offline|down for|closed for)|temporarily down|(scheduled|system|emergency|undergoing) maintenance|down for maintenance|service unavailable|be back (soon|shortly)', re.I)
@@ -176,7 +179,8 @@ def main():
         elif not me['ok'] or NOW - dt.datetime.fromisoformat(me['ok']) > dt.timedelta(days=5):
             skip.append(i)  # it blocks us every time, not just today
         state[i] = me
-        sure = kind and me['n'] >= 2 and (NOW - dt.datetime.fromisoformat(me['since'])).total_seconds() >= GAP
+        age = (NOW - dt.datetime.fromisoformat(me['since'])).total_seconds() if me['since'] else 0
+        sure = kind and me['n'] >= 2 and age >= GAP
 
         if i in now and dates[i]:
             now[i]['n'] = dates[i]
@@ -184,11 +188,16 @@ def main():
             continue
         if kind == 'open' and i in now:
             was_ = now.pop(i)
-            t = s.get('back', f"{label(s)} is open again. It had been closed since {{d}}.").format(d=nice(was_['d']))
+            if was_['s'] == 'err':
+                continue  # a short hiccup, and nobody was told it closed
+            t = s.get('back', f"{label(s)} is open again. It had been down since {{d}}.").format(d=nice(was_['d']))
             log.insert(0, {'id': f'{i}-open-{TODAY}', 'k': s['k'], 'q': s['q'], 's': 'open', 'd': TODAY.isoformat(), 't': t, 'l': s['link']})
-        elif kind == 'closed' and (i not in now or now[i]['s'] == 'moved'):
-            now[i] = {'id': i, 'k': s['k'], 'q': s['q'], 's': 'part' if s.get('part') else 'closed', 'd': dt.datetime.fromisoformat(me['since']).astimezone(ZoneInfo('America/New_York')).date().isoformat(),
-                      't': f"{label(s)} isn't opening. It failed our last two checks.", 'w': f"If it can't wait, {call(s)} and ask how to sign up without the website.", 'l': s['link']}
+        elif kind == 'closed' and (i not in now or now[i]['s'] in ('moved', 'err')):
+            d = dt.datetime.fromisoformat(me['since']).astimezone(ZoneInfo('America/New_York')).date().isoformat()
+            long = age >= LONG
+            now[i] = {'id': i, 'k': s['k'], 'q': s['q'], 's': ('part' if s.get('part') else 'closed') if long else 'err', 'd': d,
+                      't': f"{label(s)} {f'has not worked since {nice(d)}' if long else 'was not working at our last two checks'}.".replace('has not', "hasn't").replace('was not', "wasn't"),
+                      'w': f"If it can't wait, {call(s)} and ask how to sign up without the website.", 'l': s['link']}
         elif kind == 'moved' and i not in now:
             now[i] = {'id': i, 'k': s['k'], 'q': s['q'], 's': 'moved', 'd': TODAY.isoformat(),
                       't': f"The link to {label(s)} stopped working, so the state may have moved it.", 'w': f"Start from the state's home page, or {call(s)}. Alex will fix the link here.", 'l': s['link']}
@@ -196,7 +205,9 @@ def main():
     for i, e in now.items():  # our own wording wins while it is about the same closing
         n = notes.get(i)
         if n and n.get('d') == e['d']:
-            e.update({x: n[x] for x in ('t', 'w', 'l') if n.get(x)})
+            e.update({x: n[x] for x in ('t', 'w', 'l', 'c') if n.get(x)})
+            if e.get('c') and e['s'] == 'err':
+                e['s'] = 'closed'
     names = {s['id']: s for s in sites}
     cut = (TODAY - dt.timedelta(days=120)).isoformat()
     out = {'v': 1, 'checked': NOW.isoformat().replace('+00:00', 'Z'),

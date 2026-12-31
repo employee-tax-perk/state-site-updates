@@ -1,50 +1,51 @@
 {
- "AL-u": {
-  "d": "2026-12-31",
-  "t": "Alabama's unemployment sign-up page isn't opening. It only shows an error.",
-  "w": "If it can't wait, call the state's Status Unit at 334-954-4730 and ask how to sign up without the website.",
-  "l": "https://workforce.alabama.gov/employers/"
- },
  "CT-u": {
   "d": "2026-12-13",
   "t": "ReEmployCT, Connecticut's unemployment site, is closed after a cyberattack, and the state hasn't given a reopening date. Withholding and paid leave are on other sites.",
   "w": "Call the state's Tax Division at 860-263-6550.",
-  "l": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
+  "l": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+  "c": 1
  },
  "KS-u": {
   "d": "2026-12-08",
-  "t": "Kansas's unemployment system is offline after a cyberattack. Withholding is on another site.",
+  "t": "Kansas's unemployment system is offline after a cybersecurity incident. Withholding is on another site.",
   "w": "The state isn't opening new employer accounts, on paper or online. Keep the payroll records and sign up when it reopens. For questions, call 785-296-5027 or email KDOL.UITax@ks.gov.",
-  "l": "https://www.dol.ks.gov/unemployment/faq"
+  "l": "https://www.dol.ks.gov/unemployment/faq",
+  "c": 1
  },
  "ME-u": {
   "d": "2026-12-14",
-  "t": "ReEmployME, Maine's unemployment site, is closed after a cyberattack, and the state hasn't given a reopening date. Withholding and paid leave are on other sites, and those are open.",
+  "t": "ReEmployME, Maine's unemployment site, is closed after a cybersecurity incident, and the state hasn't given a reopening date. Withholding and paid leave are on other sites, and those are open.",
   "w": "Send the paper form by fax to 207-287-3733, or by mail.",
-  "l": "https://www.maine.gov/labor/reemployme/"
+  "l": "https://www.maine.gov/labor/reemployme/",
+  "c": 1
  },
  "MD-b": {
   "d": "2026-12-08",
-  "t": "BEACON, Maryland's unemployment site, is offline after a cyberattack, and the state can't look up employer accounts.",
+  "t": "BEACON, Maryland's unemployment site, is offline after a cybersecurity incident, and the state can't help with employer accounts right now.",
   "w": "You can still apply, because the registration form is on a different site. The unemployment number may take longer than usual. The employer line is 410-949-0033.",
-  "l": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
+  "l": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+  "c": 1
  },
  "MS-u": {
   "d": "2026-12-13",
   "t": "Mississippi's unemployment tax site is offline after a cyberattack, and the state hasn't given a reopening date. Withholding is on another site.",
   "w": "Employers can call 601-493-9427.",
-  "l": "https://www.mdes.ms.gov/important-update"
+  "l": "https://www.mdes.ms.gov/important-update",
+  "c": 1
  },
  "MO-b": {
   "d": "2026-12-10",
-  "t": "Missouri switched off new sign-ups on UInteract, its unemployment site, after an attempted break-in.",
+  "t": "Missouri switched off new sign-ups on UInteract, its unemployment site, after someone tried to break in.",
   "w": "A new business can still sign up for both taxes on the regular page. If the company already has a Missouri tax account and only needs unemployment, call 573-751-1995.",
-  "l": "https://labor.mo.gov/news/press-releases/update-unemployment-insurance-application-uinteract"
+  "l": "https://labor.mo.gov/news/press-releases/update-unemployment-insurance-application-uinteract",
+  "c": 1
  },
  "TX-u": {
   "d": "2026-12-04",
-  "t": "The Texas Workforce Commission took its unemployment tax sites offline after a cyberattack. The sign-up button leads to a maintenance page.",
+  "t": "Texas has its unemployment tax registration site down for emergency maintenance.",
   "w": "Call 866-274-1722. The state is giving employers extra time on deadlines since December 4.",
-  "l": "https://www.twc.texas.gov/system-maintenance"
+  "l": "https://www.twc.texas.gov/system-maintenance",
+  "c": 1
  }
 }
