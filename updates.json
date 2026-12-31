@@ -1,6 +1,6 @@
 {
  "v": 1,
- "checked": "2026-12-31T15:01:18Z",
+ "checked": "2026-12-31T15:05:40Z",
  "now": [
   {
    "id": "AL-u",
@@ -18,8 +18,8 @@
    "q": "u",
    "s": "closed",
    "d": "2026-12-13",
-   "t": "ReEmployCT, Connecticut's unemployment site, is closed after a cyberattack. Employers can't get into their accounts, and the state hasn't given a reopening date.",
-   "w": "Call the state's Tax Division at 860-263-6550. Withholding and paid leave are on other sites.",
+   "t": "ReEmployCT, Connecticut's unemployment site, is closed after a cyberattack, and the state hasn't given a reopening date. Withholding and paid leave are on other sites.",
+   "w": "Call the state's Tax Division at 860-263-6550.",
    "l": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
    "n": "2026-12-30"
   },
@@ -29,8 +29,8 @@
    "q": "u",
    "s": "closed",
    "d": "2026-12-08",
-   "t": "Kansas's unemployment system is offline after a cyberattack. The state isn't opening new employer accounts at all right now, on paper or online.",
-   "w": "Keep the payroll records and sign up when it reopens. For questions, call 785-296-5027 or email KDOL.UITax@ks.gov. Withholding is on another site.",
+   "t": "Kansas's unemployment system is offline after a cyberattack. Withholding is on another site.",
+   "w": "The state isn't opening new employer accounts, on paper or online. Keep the payroll records and sign up when it reopens. For questions, call 785-296-5027 or email KDOL.UITax@ks.gov.",
    "l": "https://www.dol.ks.gov/unemployment/faq"
   },
   {
@@ -39,8 +39,8 @@
    "q": "u",
    "s": "closed",
    "d": "2026-12-14",
-   "t": "ReEmployME, Maine's unemployment site, is closed after a cyberattack. The state hasn't given a reopening date.",
-   "w": "Send the paper form by fax to 207-287-3733, or by mail. Withholding and paid leave are on other sites, and those are open.",
+   "t": "ReEmployME, Maine's unemployment site, is closed after a cyberattack, and the state hasn't given a reopening date. Withholding and paid leave are on other sites, and those are open.",
+   "w": "Send the paper form by fax to 207-287-3733, or by mail.",
    "l": "https://www.maine.gov/labor/reemployme/",
    "n": "2026-12-29"
   },
@@ -61,8 +61,8 @@
    "q": "u",
    "s": "closed",
    "d": "2026-12-13",
-   "t": "Mississippi's unemployment tax site is offline after a cyberattack. The state hasn't given a reopening date.",
-   "w": "Employers can call 601-493-9427. Withholding is on another site.",
+   "t": "Mississippi's unemployment tax site is offline after a cyberattack, and the state hasn't given a reopening date. Withholding is on another site.",
+   "w": "Employers can call 601-493-9427.",
    "l": "https://www.mdes.ms.gov/important-update"
   },
   {
@@ -71,7 +71,7 @@
    "q": "u",
    "s": "part",
    "d": "2026-12-10",
-   "t": "Missouri switched off new online sign-ups on UInteract, its unemployment site, after an attempted break-in.",
+   "t": "Missouri switched off new sign-ups on UInteract, its unemployment site, after an attempted break-in.",
    "w": "A new business can still sign up for both taxes on the regular page. If the company already has a Missouri tax account and only needs unemployment, call 573-751-1995.",
    "l": "https://labor.mo.gov/news/press-releases/update-unemployment-insurance-application-uinteract",
    "n": "2026-12-14"
@@ -83,7 +83,7 @@
    "s": "closed",
    "d": "2026-12-04",
    "t": "The Texas Workforce Commission took its unemployment tax sites offline after a cyberattack. The sign-up button leads to a maintenance page.",
-   "w": "Call 866-274-1722. The state says employers get extra time on deadlines since December 4.",
+   "w": "Call 866-274-1722. The state is giving employers extra time on deadlines since December 4.",
    "l": "https://www.twc.texas.gov/system-maintenance"
   }
  ],
@@ -100,10 +100,12 @@
  ],
  "skip": [
   "AK-u",
+  "AR-u",
+  "CA-wu",
   "KS-u",
   "MA-u",
+  "MA-wo",
   "MI-u",
-  "MT-w",
   "NH-u"
  ]
 }
