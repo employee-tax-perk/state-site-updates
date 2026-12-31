@@ -2,11 +2,9 @@ name: Check the state sites
 
 on:
   schedule:
-    # 8:41 AM, 11:11 AM and 2:41 PM Eastern on workdays (an hour later in summer)
-    - cron: '41 13 * * 1-5'
-    - cron: '11 16 * * 1-5'
-    - cron: '41 19 * * 1-5'
-    - cron: '29,44 20 * * 4'  # today only, to see that the schedule starts by itself
+    # Every hour from 6:41 AM to 6:41 PM Eastern on workdays (an hour later in summer).
+    # GitHub starts these late or skips some, so check.py passes on the ones that come too soon after the last check.
+    - cron: '41 11-23 * * 1-5'
   workflow_dispatch:
 
 permissions:
@@ -20,6 +18,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - name: Open every sign-up page
         run: python3 check.py
       - name: Save the results
@@ -27,6 +27,7 @@ jobs:
           git config user.name "state-site-check"
           git config user.email "actions@users.noreply.github.com"
           git add updates.json state.json
+          git diff --cached --quiet && exit 0
           git commit -m "Checked $(TZ=America/New_York date '+%b %-d, %-I:%M %p')"
           git pull --rebase
           git push
