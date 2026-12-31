@@ -11,6 +11,9 @@ Nothing changes on one bad load. After two bad checks in a row, at least 75 minu
 working ("err"). It becomes "closed" when it has been that way for 20 hours, or when notes.json has the state's own
 notice ("c": 1, with the link to it in "l"). It counts as open again after two good checks in a row.
 Sites that never let an automatic check in are listed under "skip". Their entries only change by hand, in updates.json.
+
+GitHub can start a scheduled check hours late, or skip it, so the schedule asks for one every hour and most of them have
+nothing to do: a scheduled check only goes ahead between 6 AM and 8 PM Eastern, 100 minutes or more after the last one.
 """
 import concurrent.futures as cf
 import datetime as dt
@@ -32,6 +35,7 @@ NOW = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
 TODAY = NOW.astimezone(ZoneInfo('America/New_York')).date()
 GAP = 75 * 60
 LONG = 20 * 3600
+REST = 100 * 60
 
 SERVER = {500, 502, 503, 504, 520, 521, 522, 523, 524, 530}
 DOWN = re.compile(r'(temporarily|currently|is|are) (unavailable|offline|down for|closed for)|temporarily down|(scheduled|system|emergency|undergoing) maintenance|down for maintenance|service unavailable|be back (soon|shortly)', re.I)
@@ -152,9 +156,20 @@ def call(site):
     return f"call {site['ph']}" if site.get('ph') else 'call the state'
 
 
+def due(last):
+    if os.environ.get('GITHUB_EVENT_NAME') != 'schedule':
+        return True
+    if not 6 <= NOW.astimezone(ZoneInfo('America/New_York')).hour < 20:
+        return False  # many of these sites are down for upkeep at night
+    return not last or (NOW - dt.datetime.fromisoformat(last.replace('Z', '+00:00'))).total_seconds() >= REST
+
+
 def main():
     sites, notes = load('sites.json', []), load('notes.json', {})
     old, up = load('state.json', {}), load('updates.json', {'now': [], 'log': []})
+    if not due(up.get('checked')):
+        print(f"Nothing to do. The last check was {up.get('checked')}.")
+        return 0
     with cf.ThreadPoolExecutor(10) as pool:
         found = dict(zip([s['id'] for s in sites], pool.map(look, sites)))
         dates = dict(zip([s['id'] for s in sites], pool.map(notice, sites)))

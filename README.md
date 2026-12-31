@@ -2,7 +2,7 @@
 
 The [State Payroll Setup](https://state-payroll-setup.github.io) page reads `updates.json` from here to show which states' payroll tax sign-up sites are closed right now, and which ones opened again.
 
-`check.py` opens each state's sign-up page three times each workday (see `.github/workflows/check.yml`). One bad load changes nothing. After two bad checks in a row, at least 75 minutes apart, a site is listed as not working. It's listed as closed when the state says so in its own notice, or when it has been down for most of a day. Some states block automatic checks. Those are listed under `skip`.
+`check.py` opens each state's sign-up page every couple of hours on workdays (see `.github/workflows/check.yml`). One bad load changes nothing. After two bad checks in a row, at least 75 minutes apart, a site is listed as not working. It's listed as closed when the state says so in its own notice, or when it has been down for most of a day. Some states block automatic checks. Those are listed under `skip`.
 
 Everything here comes from the states' own public pages. There is no client information in this repository.
 
