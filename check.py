@@ -8,7 +8,7 @@ state.json    the last results, so one bad load never counts as a closing
 updates.json  what the page shows
 
 A site counts as closed after two bad checks in a row, at least 75 minutes apart, and as open again the same way.
-Sites that block automatic checks are listed under "skip" and are never changed by this script.
+Sites that never let an automatic check in are listed under "skip". Their entries only change by hand, in updates.json.
 """
 import concurrent.futures as cf
 import datetime as dt
@@ -166,14 +166,15 @@ def main():
         if v == 'silent' and not was.get('ok'):
             v = 'blocked'  # it has never answered us, so this says nothing about the site
         kind = {'ok': 'open', 'bad': 'closed', 'silent': 'closed', 'gone': 'moved'}.get(v)
-        me = {'saw': v, 'kind': kind or was.get('kind', ''), 'since': was.get('since', ''), 'n': was.get('n', 0), 'ok': bool(was.get('ok') or v == 'ok')}
+        ok = NOW.isoformat() if v == 'ok' else was.get('ok') or ''
+        me = {'saw': v, 'kind': kind or was.get('kind', ''), 'since': was.get('since', ''), 'n': was.get('n', 0), 'ok': ok if isinstance(ok, str) else NOW.isoformat()}
         if kind:
             if kind == was.get('kind'):
                 me['n'] += 1
             else:
                 me['n'], me['since'] = 1, NOW.isoformat()
-        elif v == 'blocked':
-            skip.append(i)
+        elif not me['ok'] or NOW - dt.datetime.fromisoformat(me['ok']) > dt.timedelta(days=5):
+            skip.append(i)  # it blocks us every time, not just today
         state[i] = me
         sure = kind and me['n'] >= 2 and (NOW - dt.datetime.fromisoformat(me['since'])).total_seconds() >= GAP
 
