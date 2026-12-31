@@ -1,6 +1,6 @@
 """Checks the states' payroll tax sign-up sites and writes updates.json.
 
-The State Payroll Setup page (https://state-payroll-setup.netlify.app) reads updates.json when someone opens it.
+The State Payroll Setup page (https://state-payroll-setup.github.io) reads updates.json when someone opens it.
 
 sites.json    what to check, one entry per sign-up site
 notes.json    hand-written wording for closings we already know the story of
@@ -27,7 +27,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-UA = 'Mozilla/5.0 (compatible; HURF-StatePayrollSetup/1.0; +https://state-payroll-setup.netlify.app)'
+UA = 'Mozilla/5.0 (compatible; HURF-StatePayrollSetup/1.0; +https://state-payroll-setup.github.io)'
 NOW = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
 TODAY = NOW.astimezone(ZoneInfo('America/New_York')).date()
 GAP = 75 * 60
@@ -205,7 +205,7 @@ def main():
     for i, e in now.items():  # our own wording wins while it is about the same closing
         n = notes.get(i)
         if n and n.get('d') == e['d']:
-            e.update({x: n[x] for x in ('t', 'w', 'l', 'c') if n.get(x)})
+            e.update({x: n[x] for x in ('t', 'w', 'p', 'l', 'c') if n.get(x)})
             if e.get('c') and e['s'] == 'err':
                 e['s'] = 'closed'
     names = {s['id']: s for s in sites}

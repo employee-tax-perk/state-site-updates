@@ -3,6 +3,7 @@
   "d": "2026-12-13",
   "t": "ReEmployCT, Connecticut's unemployment site, is closed after a cyberattack, and the state hasn't given a reopening date. Withholding and paid leave are on other sites.",
   "w": "Call the state's Tax Division at 860-263-6550.",
+  "p": "Questions about balances and payment plans have to wait until the site is back.",
   "l": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
   "c": 1
  },
@@ -10,6 +11,7 @@
   "d": "2026-12-08",
   "t": "Kansas's unemployment system is offline after a cybersecurity incident. Withholding is on another site.",
   "w": "The state isn't opening new employer accounts, on paper or online. Keep the payroll records and sign up when it reopens. For questions, call 785-296-5027 or email KDOL.UITax@ks.gov.",
+  "p": "Kansas won't charge late fees or interest for delays the outage caused. Keep the wage records and file when the site is back. Old accounts can't be reopened yet.",
   "l": "https://www.dol.ks.gov/unemployment/faq",
   "c": 1
  },
@@ -17,6 +19,7 @@
   "d": "2026-12-14",
   "t": "ReEmployME, Maine's unemployment site, is closed after a cybersecurity incident, and the state hasn't given a reopening date. Withholding and paid leave are on other sites, and those are open.",
   "w": "Send the paper form by fax to 207-287-3733, or by mail.",
+  "p": "Maine's notice doesn't say how to file or pay in the meantime, so ask when you call.",
   "l": "https://www.maine.gov/labor/reemployme/",
   "c": 1
  },
@@ -24,6 +27,7 @@
   "d": "2026-12-08",
   "t": "BEACON, Maryland's unemployment site, is offline after a cybersecurity incident, and the state can't help with employer accounts right now.",
   "w": "You can still apply, because the registration form is on a different site. The unemployment number may take longer than usual. The employer line is 410-949-0033.",
+  "p": "The state can't look into employer accounts right now, so it may not have a number for you yet. It can answer general questions.",
   "l": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
   "c": 1
  },
@@ -31,6 +35,7 @@
   "d": "2026-12-13",
   "t": "Mississippi's unemployment tax site is offline after a cyberattack, and the state hasn't given a reopening date. Withholding is on another site.",
   "w": "Employers can call 601-493-9427.",
+  "p": "Employers can't report wages or pay there right now. Mississippi says to catch up once the site is back.",
   "l": "https://www.mdes.ms.gov/important-update",
   "c": 1
  },
@@ -44,7 +49,8 @@
  "TX-u": {
   "d": "2026-12-04",
   "t": "Texas has its unemployment tax registration site down for emergency maintenance.",
-  "w": "Call 866-274-1722. The state is giving employers extra time on deadlines since December 4.",
+  "w": "Call 866-274-1722.",
+  "p": "The site for reports and payments is down too. The state is giving employers extra time on deadlines since December 4.",
   "l": "https://www.twc.texas.gov/system-maintenance",
   "c": 1
  }
