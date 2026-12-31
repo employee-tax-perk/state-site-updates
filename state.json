@@ -1,0 +1,576 @@
+{
+ "AL-u": {
+  "saw": "bad",
+  "kind": "closed",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": false
+ },
+ "AL-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "AK-u": {
+  "saw": "blocked",
+  "kind": "",
+  "since": "",
+  "n": 0,
+  "ok": false
+ },
+ "AZ-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "AR-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "AR-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "CA-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "CO-o": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "CO-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "CT-o": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "CT-u": {
+  "saw": "bad",
+  "kind": "closed",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": false
+ },
+ "CT-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "DE-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "DC-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "FL-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "GA-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "GA-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "HI-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "HI-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "ID-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "IL-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "IN-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "IN-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "IA-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "IA-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "KS-u": {
+  "saw": "blocked",
+  "kind": "",
+  "since": "",
+  "n": 0,
+  "ok": false
+ },
+ "KS-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "KY-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "KY-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "LA-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "ME-o": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "ME-u": {
+  "saw": "bad",
+  "kind": "closed",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": false
+ },
+ "ME-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MD-b": {
+  "saw": "bad",
+  "kind": "closed",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": false
+ },
+ "MD-o": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MD-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MA-u": {
+  "saw": "blocked",
+  "kind": "",
+  "since": "",
+  "n": 0,
+  "ok": false
+ },
+ "MA-wo": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MI-u": {
+  "saw": "blocked",
+  "kind": "",
+  "since": "",
+  "n": 0,
+  "ok": false
+ },
+ "MI-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MN-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MN-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MS-u": {
+  "saw": "bad",
+  "kind": "closed",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": false
+ },
+ "MS-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MO-b": {
+  "saw": "bad",
+  "kind": "closed",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": false
+ },
+ "MO-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MT-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "MT-w": {
+  "saw": "blocked",
+  "kind": "",
+  "since": "",
+  "n": 0,
+  "ok": false
+ },
+ "NE-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NE-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NV-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NH-u": {
+  "saw": "blocked",
+  "kind": "",
+  "since": "",
+  "n": 0,
+  "ok": false
+ },
+ "NJ-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NM-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NM-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NY-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NC-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "NC-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "ND-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "ND-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "OH-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "OH-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "OK-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "OK-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "OR-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "PA-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "RI-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "SC-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "SC-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "SD-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "TN-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "TX-u": {
+  "saw": "bad",
+  "kind": "closed",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": false
+ },
+ "UT-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "UT-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "VT-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "VT-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "VA-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "VA-w": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "WA-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "WV-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "WI-wu": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ },
+ "WY-u": {
+  "saw": "ok",
+  "kind": "open",
+  "since": "2026-12-31T15:01:18+00:00",
+  "n": 1,
+  "ok": true
+ }
+}
