@@ -1,0 +1,1073 @@
+[
+ {
+  "id": "AL-u",
+  "k": "AL",
+  "n": "Alabama",
+  "q": "u",
+  "link": "https://labor.alabama.gov/egovregistration/",
+  "check": [
+   {
+    "url": "https://labor.alabama.gov/egovregistration/"
+   }
+  ],
+  "ph": "334-954-4730"
+ },
+ {
+  "id": "AL-w",
+  "k": "AL",
+  "n": "Alabama",
+  "q": "w",
+  "link": "https://myalabamataxes.alabama.gov/_/",
+  "check": [
+   {
+    "url": "https://myalabamataxes.alabama.gov/_/"
+   }
+  ]
+ },
+ {
+  "id": "AK-u",
+  "k": "AK",
+  "n": "Alaska",
+  "q": "u",
+  "link": "https://my.alaska.gov/",
+  "check": [
+   {
+    "url": "https://my.alaska.gov/"
+   }
+  ],
+  "ph": "888-448-3527"
+ },
+ {
+  "id": "AZ-wu",
+  "k": "AZ",
+  "n": "Arizona",
+  "q": "wu",
+  "link": "https://www.aztaxes.gov/",
+  "check": [
+   {
+    "url": "https://www.aztaxes.gov/"
+   }
+  ],
+  "ph": "602-771-6602"
+ },
+ {
+  "id": "AR-u",
+  "k": "AR",
+  "n": "Arkansas",
+  "q": "u",
+  "link": "https://www.workforce.arkansas.gov/Tax21/Home.aspx",
+  "check": [
+   {
+    "url": "https://www.workforce.arkansas.gov/Tax21/Home.aspx"
+   }
+  ],
+  "ph": "501-682-3798"
+ },
+ {
+  "id": "AR-w",
+  "k": "AR",
+  "n": "Arkansas",
+  "q": "w",
+  "link": "https://atap.arkansas.gov/_/",
+  "check": [
+   {
+    "url": "https://atap.arkansas.gov/_/"
+   }
+  ]
+ },
+ {
+  "id": "CA-wu",
+  "k": "CA",
+  "n": "California",
+  "q": "wu",
+  "link": "https://edd.ca.gov/en/payroll_taxes/e-Services_for_Business/",
+  "check": [
+   {
+    "url": "https://edd.ca.gov/en/payroll_taxes/e-Services_for_Business/"
+   }
+  ],
+  "ph": "888-745-3886"
+ },
+ {
+  "id": "CO-o",
+  "k": "CO",
+  "n": "Colorado",
+  "q": "o",
+  "link": "https://famli.colorado.gov/employers",
+  "check": [
+   {
+    "url": "https://famli.colorado.gov/employers"
+   }
+  ],
+  "o": "FAMLI paid leave"
+ },
+ {
+  "id": "CO-wu",
+  "k": "CO",
+  "n": "Colorado",
+  "q": "wu",
+  "link": "https://mybiz.colorado.gov/intro",
+  "check": [
+   {
+    "url": "https://mybiz.colorado.gov/intro"
+   }
+  ],
+  "ph": "303-318-9100"
+ },
+ {
+  "id": "CT-o",
+  "k": "CT",
+  "n": "Connecticut",
+  "q": "o",
+  "link": "https://www.ctpaidleave.org/",
+  "check": [
+   {
+    "url": "https://www.ctpaidleave.org/"
+   }
+  ],
+  "o": "CT Paid Leave"
+ },
+ {
+  "id": "CT-u",
+  "k": "CT",
+  "n": "Connecticut",
+  "q": "u",
+  "link": "https://reemploycttax.dol.ct.gov/accessct/faces/login/login_local.xhtml",
+  "check": [
+   {
+    "url": "https://reemployct.dol.ct.gov/"
+   },
+   {
+    "url": "https://reemploycttax.dol.ct.gov/accessct/faces/login/login_local.xhtml"
+   }
+  ],
+  "ph": "860-263-6550",
+  "notice": {
+   "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+   "date": "(\\d{1,2}/\\d{1,2}/\\d{2}) \\| CT Dept"
+  }
+ },
+ {
+  "id": "CT-w",
+  "k": "CT",
+  "n": "Connecticut",
+  "q": "w",
+  "link": "https://drs.ct.gov/eservices/_/",
+  "check": [
+   {
+    "url": "https://drs.ct.gov/eservices/_/"
+   }
+  ]
+ },
+ {
+  "id": "DE-wu",
+  "k": "DE",
+  "n": "Delaware",
+  "q": "wu",
+  "link": "https://onestop.delaware.gov/Operate_Register",
+  "check": [
+   {
+    "url": "https://onestop.delaware.gov/Operate_Register"
+   }
+  ],
+  "ph": "302-761-8482"
+ },
+ {
+  "id": "DC-wu",
+  "k": "DC",
+  "n": "District of Columbia",
+  "q": "wu",
+  "link": "https://mytax.dc.gov/_/",
+  "check": [
+   {
+    "url": "https://mytax.dc.gov/_/"
+   }
+  ],
+  "ph": "202-698-7550"
+ },
+ {
+  "id": "FL-u",
+  "k": "FL",
+  "n": "Florida",
+  "q": "u",
+  "link": "https://taxapps.floridarevenue.com/taxregistration",
+  "check": [
+   {
+    "url": "https://taxapps.floridarevenue.com/taxregistration"
+   }
+  ],
+  "ph": "800-482-8293"
+ },
+ {
+  "id": "GA-u",
+  "k": "GA",
+  "n": "Georgia",
+  "q": "u",
+  "link": "https://dol.georgia.gov/online-services",
+  "check": [
+   {
+    "url": "https://dol.georgia.gov/online-services"
+   }
+  ],
+  "ph": "404-232-3001"
+ },
+ {
+  "id": "GA-w",
+  "k": "GA",
+  "n": "Georgia",
+  "q": "w",
+  "link": "https://gtc.dor.ga.gov/_/",
+  "check": [
+   {
+    "url": "https://gtc.dor.ga.gov/_/"
+   }
+  ]
+ },
+ {
+  "id": "HI-u",
+  "k": "HI",
+  "n": "Hawaii",
+  "q": "u",
+  "link": "https://uiclaims.hawaii.gov/",
+  "check": [
+   {
+    "url": "https://uiclaims.hawaii.gov/"
+   }
+  ],
+  "ph": "808-762-5752"
+ },
+ {
+  "id": "HI-w",
+  "k": "HI",
+  "n": "Hawaii",
+  "q": "w",
+  "link": "https://hitax.hawaii.gov/_/",
+  "check": [
+   {
+    "url": "https://hitax.hawaii.gov/_/"
+   }
+  ]
+ },
+ {
+  "id": "ID-wu",
+  "k": "ID",
+  "n": "Idaho",
+  "q": "wu",
+  "link": "https://tax.idaho.gov/online-services/business-registration/",
+  "check": [
+   {
+    "url": "https://tax.idaho.gov/online-services/business-registration/"
+   }
+  ],
+  "ph": "208-332-3576"
+ },
+ {
+  "id": "IL-wu",
+  "k": "IL",
+  "n": "Illinois",
+  "q": "wu",
+  "link": "https://mytax.illinois.gov/_/",
+  "check": [
+   {
+    "url": "https://mytax.illinois.gov/_/"
+   }
+  ],
+  "ph": "800-247-4984"
+ },
+ {
+  "id": "IN-u",
+  "k": "IN",
+  "n": "Indiana",
+  "q": "u",
+  "link": "https://uplink.in.gov/ESS/ESSLogon.htm",
+  "check": [
+   {
+    "url": "https://uplink.in.gov/ESS/ESSLogon.htm"
+   }
+  ],
+  "ph": "800-891-6499"
+ },
+ {
+  "id": "IN-w",
+  "k": "IN",
+  "n": "Indiana",
+  "q": "w",
+  "link": "https://inbiz.in.gov/start-business/step-two/",
+  "check": [
+   {
+    "url": "https://inbiz.in.gov/start-business/step-two/"
+   }
+  ]
+ },
+ {
+  "id": "IA-u",
+  "k": "IA",
+  "n": "Iowa",
+  "q": "u",
+  "link": "https://www.myiowaui.org/UITIPTaxWeb/",
+  "check": [
+   {
+    "url": "https://www.myiowaui.org/UITIPTaxWeb/"
+   }
+  ],
+  "ph": "888-848-7442"
+ },
+ {
+  "id": "IA-w",
+  "k": "IA",
+  "n": "Iowa",
+  "q": "w",
+  "link": "https://govconnect.iowa.gov/tap/_/",
+  "check": [
+   {
+    "url": "https://govconnect.iowa.gov/tap/_/"
+   }
+  ]
+ },
+ {
+  "id": "KS-u",
+  "k": "KS",
+  "n": "Kansas",
+  "q": "u",
+  "link": "https://www.dol.ks.gov/employers/employer-services",
+  "check": [
+   {
+    "url": "https://www.dol.ks.gov/employers/employer-services"
+   }
+  ],
+  "ph": "785-296-5027"
+ },
+ {
+  "id": "KS-w",
+  "k": "KS",
+  "n": "Kansas",
+  "q": "w",
+  "link": "https://www.ksrevenue.gov/busregistration.html",
+  "check": [
+   {
+    "url": "https://www.ksrevenue.gov/busregistration.html"
+   }
+  ]
+ },
+ {
+  "id": "KY-u",
+  "k": "KY",
+  "n": "Kentucky",
+  "q": "u",
+  "link": "https://ui.ky.gov/",
+  "check": [
+   {
+    "url": "https://ui.ky.gov/"
+   }
+  ],
+  "ph": "502-564-3326"
+ },
+ {
+  "id": "KY-w",
+  "k": "KY",
+  "n": "Kentucky",
+  "q": "w",
+  "link": "https://onestop.ky.gov/",
+  "check": [
+   {
+    "url": "https://onestop.ky.gov/"
+   }
+  ]
+ },
+ {
+  "id": "LA-wu",
+  "k": "LA",
+  "n": "Louisiana",
+  "q": "wu",
+  "link": "https://geauxbiz.sos.la.gov/",
+  "check": [
+   {
+    "url": "https://geauxbiz.sos.la.gov/"
+   }
+  ],
+  "ph": "866-783-5567"
+ },
+ {
+  "id": "ME-o",
+  "k": "ME",
+  "n": "Maine",
+  "q": "o",
+  "link": "https://pfml.maine.gov/contributions/_/",
+  "check": [
+   {
+    "url": "https://pfml.maine.gov/contributions/_/"
+   }
+  ],
+  "o": "Paid family and medical leave"
+ },
+ {
+  "id": "ME-u",
+  "k": "ME",
+  "n": "Maine",
+  "q": "u",
+  "link": "https://assist.reemployme.maine.gov/ep/landing",
+  "check": [
+   {
+    "url": "https://reemployme.maine.gov/"
+   },
+   {
+    "url": "https://www.maine.gov/unemployment/",
+    "bad": "ReEmployME (is|remains) temporarily unavailable"
+   }
+  ],
+  "ph": "207-621-5120",
+  "notice": {
+   "url": "https://www.maine.gov/labor/reemployme/",
+   "date": "Last updated: (\\w+ \\d{1,2}, \\d{4})"
+  }
+ },
+ {
+  "id": "ME-w",
+  "k": "ME",
+  "n": "Maine",
+  "q": "w",
+  "link": "https://revenue.maine.gov/_/",
+  "check": [
+   {
+    "url": "https://revenue.maine.gov/_/"
+   }
+  ],
+  "ph": "207-624-9784"
+ },
+ {
+  "id": "MD-b",
+  "k": "MD",
+  "n": "Maryland",
+  "q": "u",
+  "part": 1,
+  "ph": "410-949-0033",
+  "link": "https://beacon.labor.maryland.gov/",
+  "site": "BEACON, Maryland's unemployment site,",
+  "back": "BEACON, Maryland's unemployment site, is open again. It had been offline since {d}.",
+  "check": [
+   {
+    "url": "https://beacon.labor.maryland.gov/",
+    "bad": "\\(BEACON\\) is (temporarily|currently) (unavailable|offline)"
+   }
+  ],
+  "notice": {
+   "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+   "date": "Last updated: (\\w+ \\d{1,2}, \\d{4})"
+  }
+ },
+ {
+  "id": "MD-o",
+  "k": "MD",
+  "n": "Maryland",
+  "q": "o",
+  "link": "https://paidleave.maryland.gov/",
+  "check": [
+   {
+    "url": "https://paidleave.maryland.gov/"
+   }
+  ],
+  "o": "FAMLI paid leave"
+ },
+ {
+  "id": "MD-wu",
+  "k": "MD",
+  "n": "Maryland",
+  "q": "wu",
+  "link": "https://interactive.marylandtaxes.gov/webapps/comptrollercra/entrance.asp",
+  "check": [
+   {
+    "url": "https://interactive.marylandtaxes.gov/webapps/comptrollercra/entrance.asp"
+   }
+  ],
+  "ph": "410-949-0033"
+ },
+ {
+  "id": "MA-u",
+  "k": "MA",
+  "n": "Massachusetts",
+  "q": "u",
+  "link": "https://www.mass.gov/how-to/register-my-business-with-dua",
+  "check": [
+   {
+    "url": "https://www.mass.gov/how-to/register-my-business-with-dua"
+   }
+  ],
+  "ph": "617-626-5075"
+ },
+ {
+  "id": "MA-wo",
+  "k": "MA",
+  "n": "Massachusetts",
+  "q": "wo",
+  "link": "https://mtc.dor.state.ma.us/mtc/_/",
+  "check": [
+   {
+    "url": "https://mtc.dor.state.ma.us/mtc/_/"
+   }
+  ],
+  "o": "Paid family and medical leave"
+ },
+ {
+  "id": "MI-u",
+  "k": "MI",
+  "n": "Michigan",
+  "q": "u",
+  "link": "https://www.michigan.gov/leo/bureaus-agencies/uia",
+  "check": [
+   {
+    "url": "https://www.michigan.gov/leo/bureaus-agencies/uia"
+   }
+  ],
+  "ph": "855-484-2636"
+ },
+ {
+  "id": "MI-w",
+  "k": "MI",
+  "n": "Michigan",
+  "q": "w",
+  "link": "https://mto.treasury.michigan.gov/",
+  "check": [
+   {
+    "url": "https://mto.treasury.michigan.gov/"
+   }
+  ]
+ },
+ {
+  "id": "MN-u",
+  "k": "MN",
+  "n": "Minnesota",
+  "q": "u",
+  "link": "https://www.uimn.org/employers/",
+  "check": [
+   {
+    "url": "https://www.uimn.org/employers/"
+   }
+  ],
+  "ph": "651-296-6141"
+ },
+ {
+  "id": "MN-w",
+  "k": "MN",
+  "n": "Minnesota",
+  "q": "w",
+  "link": "https://www.mndor.state.mn.us/tp/eservices/_/",
+  "check": [
+   {
+    "url": "https://www.mndor.state.mn.us/tp/eservices/_/"
+   }
+  ]
+ },
+ {
+  "id": "MS-u",
+  "k": "MS",
+  "n": "Mississippi",
+  "q": "u",
+  "link": "https://accessmstax.mdes.ms.gov/accessmstax/faces/login/login.xhtml",
+  "check": [
+   {
+    "url": "https://accessmstax.mdes.ms.gov/accessmstax/faces/login/login.xhtml"
+   }
+  ],
+  "ph": "601-493-9427"
+ },
+ {
+  "id": "MS-w",
+  "k": "MS",
+  "n": "Mississippi",
+  "q": "w",
+  "link": "https://tap.dor.ms.gov/_/",
+  "check": [
+   {
+    "url": "https://tap.dor.ms.gov/_/"
+   }
+  ]
+ },
+ {
+  "id": "MO-b",
+  "k": "MO",
+  "n": "Missouri",
+  "q": "u",
+  "part": 1,
+  "ph": "573-751-1995",
+  "link": "https://uinteract.labor.mo.gov/",
+  "site": "The sign-up on UInteract, Missouri's unemployment site,",
+  "back": "Missouri turned new sign-ups on UInteract, its unemployment site, back on. They had been off since {d}.",
+  "check": [
+   {
+    "url": "https://labor.mo.gov/news/press-releases/update-unemployment-insurance-application-uinteract",
+    "bad": "only unavailable functionality is the ability to register"
+   }
+  ]
+ },
+ {
+  "id": "MO-wu",
+  "k": "MO",
+  "n": "Missouri",
+  "q": "wu",
+  "link": "https://dor.mo.gov/register-business/",
+  "check": [
+   {
+    "url": "https://dor.mo.gov/register-business/"
+   }
+  ],
+  "ph": "573-751-1995"
+ },
+ {
+  "id": "MT-u",
+  "k": "MT",
+  "n": "Montana",
+  "q": "u",
+  "link": "https://uieservices.mt.gov/",
+  "check": [
+   {
+    "url": "https://uieservices.mt.gov/"
+   }
+  ],
+  "ph": "406-444-3834"
+ },
+ {
+  "id": "MT-w",
+  "k": "MT",
+  "n": "Montana",
+  "q": "w",
+  "link": "https://tap.dor.mt.gov/_/",
+  "check": [
+   {
+    "url": "https://tap.dor.mt.gov/_/"
+   }
+  ]
+ },
+ {
+  "id": "NE-u",
+  "k": "NE",
+  "n": "Nebraska",
+  "q": "u",
+  "link": "https://neworks.nebraska.gov/",
+  "check": [
+   {
+    "url": "https://neworks.nebraska.gov/"
+   }
+  ],
+  "ph": "402-471-9898"
+ },
+ {
+  "id": "NE-w",
+  "k": "NE",
+  "n": "Nebraska",
+  "q": "w",
+  "link": "https://revenue.nebraska.gov/businesses/register-your-new-business-online",
+  "check": [
+   {
+    "url": "https://revenue.nebraska.gov/businesses/register-your-new-business-online"
+   }
+  ]
+ },
+ {
+  "id": "NV-u",
+  "k": "NV",
+  "n": "Nevada",
+  "q": "u",
+  "link": "https://nui.nv.gov/ESS/_/",
+  "check": [
+   {
+    "url": "https://nui.nv.gov/ESS/_/"
+   }
+  ],
+  "ph": "775-684-6300"
+ },
+ {
+  "id": "NH-u",
+  "k": "NH",
+  "n": "New Hampshire",
+  "q": "u",
+  "link": "https://www.nhes.nh.gov/employers/register-your-company-nh",
+  "check": [
+   {
+    "url": "https://www.nhes.nh.gov/employers/register-your-company-nh"
+   }
+  ],
+  "ph": "603-228-4033"
+ },
+ {
+  "id": "NJ-wu",
+  "k": "NJ",
+  "n": "New Jersey",
+  "q": "wu",
+  "link": "https://www.njportal.com/DOR/BusinessRegistration/",
+  "check": [
+   {
+    "url": "https://www.njportal.com/DOR/BusinessRegistration/"
+   }
+  ],
+  "ph": "609-292-7162"
+ },
+ {
+  "id": "NM-u",
+  "k": "NM",
+  "n": "New Mexico",
+  "q": "u",
+  "link": "https://ui.dws.state.nm.us/",
+  "check": [
+   {
+    "url": "https://ui.dws.state.nm.us/"
+   }
+  ],
+  "ph": "877-664-6984"
+ },
+ {
+  "id": "NM-w",
+  "k": "NM",
+  "n": "New Mexico",
+  "q": "w",
+  "link": "https://tap.state.nm.us/tap/_/",
+  "check": [
+   {
+    "url": "https://tap.state.nm.us/tap/_/"
+   }
+  ]
+ },
+ {
+  "id": "NY-wu",
+  "k": "NY",
+  "n": "New York",
+  "q": "wu",
+  "link": "https://www.businessexpress.ny.gov/",
+  "check": [
+   {
+    "url": "https://www.businessexpress.ny.gov/"
+   }
+  ],
+  "ph": "518-457-4179"
+ },
+ {
+  "id": "NC-u",
+  "k": "NC",
+  "n": "North Carolina",
+  "q": "u",
+  "link": "https://fed.div.des.nc.gov/ofis/citizen/pages/public/SelfRegStart.aspx",
+  "check": [
+   {
+    "url": "https://fed.div.des.nc.gov/ofis/citizen/pages/public/SelfRegStart.aspx"
+   }
+  ],
+  "ph": "919-707-1150"
+ },
+ {
+  "id": "NC-w",
+  "k": "NC",
+  "n": "North Carolina",
+  "q": "w",
+  "link": "https://www.ncdor.gov/registration",
+  "check": [
+   {
+    "url": "https://www.ncdor.gov/registration"
+   }
+  ]
+ },
+ {
+  "id": "ND-u",
+  "k": "ND",
+  "n": "North Dakota",
+  "q": "u",
+  "link": "https://apps.nd.gov/jsnd/uiiatax/login.htm",
+  "check": [
+   {
+    "url": "https://apps.nd.gov/jsnd/uiiatax/login.htm"
+   }
+  ],
+  "ph": "701-328-2814"
+ },
+ {
+  "id": "ND-w",
+  "k": "ND",
+  "n": "North Dakota",
+  "q": "w",
+  "link": "https://tap.tax.nd.gov/",
+  "check": [
+   {
+    "url": "https://tap.tax.nd.gov/"
+   }
+  ]
+ },
+ {
+  "id": "OH-u",
+  "k": "OH",
+  "n": "Ohio",
+  "q": "u",
+  "link": "https://thesource.jfs.ohio.gov/employer.html",
+  "check": [
+   {
+    "url": "https://thesource.jfs.ohio.gov/employer.html"
+   }
+  ],
+  "ph": "614-466-2319"
+ },
+ {
+  "id": "OH-w",
+  "k": "OH",
+  "n": "Ohio",
+  "q": "w",
+  "link": "https://gateway.ohio.gov/",
+  "check": [
+   {
+    "url": "https://gateway.ohio.gov/"
+   }
+  ]
+ },
+ {
+  "id": "OK-u",
+  "k": "OK",
+  "n": "Oklahoma",
+  "q": "u",
+  "link": "https://eztaxexpress.oesc.ok.gov/",
+  "check": [
+   {
+    "url": "https://eztaxexpress.oesc.ok.gov/"
+   }
+  ],
+  "ph": "405-525-6799"
+ },
+ {
+  "id": "OK-w",
+  "k": "OK",
+  "n": "Oklahoma",
+  "q": "w",
+  "link": "https://oktap.tax.ok.gov/oktap/web/_/",
+  "check": [
+   {
+    "url": "https://oktap.tax.ok.gov/oktap/web/_/"
+   }
+  ]
+ },
+ {
+  "id": "OR-wu",
+  "k": "OR",
+  "n": "Oregon",
+  "q": "wu",
+  "link": "https://revenueonline.dor.oregon.gov/tap/_/",
+  "check": [
+   {
+    "url": "https://revenueonline.dor.oregon.gov/tap/_/"
+   }
+  ],
+  "ph": "503-947-1488"
+ },
+ {
+  "id": "PA-wu",
+  "k": "PA",
+  "n": "Pennsylvania",
+  "q": "wu",
+  "link": "https://mypath.pa.gov/_/",
+  "check": [
+   {
+    "url": "https://mypath.pa.gov/_/"
+   }
+  ],
+  "ph": "866-403-6163"
+ },
+ {
+  "id": "RI-wu",
+  "k": "RI",
+  "n": "Rhode Island",
+  "q": "wu",
+  "link": "https://www.ri.gov/taxation/BAR/",
+  "check": [
+   {
+    "url": "https://www.ri.gov/taxation/BAR/"
+   }
+  ],
+  "ph": "401-574-8700"
+ },
+ {
+  "id": "SC-u",
+  "k": "SC",
+  "n": "South Carolina",
+  "q": "u",
+  "link": "https://uitax.dew.sc.gov/",
+  "check": [
+   {
+    "url": "https://uitax.dew.sc.gov/"
+   }
+  ],
+  "ph": "803-737-2400"
+ },
+ {
+  "id": "SC-w",
+  "k": "SC",
+  "n": "South Carolina",
+  "q": "w",
+  "link": "https://dor.sc.gov/tax/registration",
+  "check": [
+   {
+    "url": "https://dor.sc.gov/tax/registration"
+   }
+  ]
+ },
+ {
+  "id": "SD-u",
+  "k": "SD",
+  "n": "South Dakota",
+  "q": "u",
+  "link": "https://dlr.sd.gov/ra/businesses/registration.aspx",
+  "check": [
+   {
+    "url": "https://dlr.sd.gov/ra/businesses/registration.aspx"
+   }
+  ],
+  "ph": "605-626-2312"
+ },
+ {
+  "id": "TN-u",
+  "k": "TN",
+  "n": "Tennessee",
+  "q": "u",
+  "link": "https://jobs4tnui.tn.gov/employer/_/",
+  "check": [
+   {
+    "url": "https://jobs4tnui.tn.gov/employer/_/"
+   }
+  ],
+  "ph": "615-741-2486"
+ },
+ {
+  "id": "TX-u",
+  "k": "TX",
+  "n": "Texas",
+  "q": "u",
+  "link": "https://www.twc.texas.gov/businesses/unemployment-tax-registration",
+  "check": [
+   {
+    "url": "https://apps.twc.texas.gov/UITAXSERV/security/logon.do",
+    "bad": "system-maintenance|emergency maintenance"
+   }
+  ],
+  "ph": "866-274-1722"
+ },
+ {
+  "id": "UT-u",
+  "k": "UT",
+  "n": "Utah",
+  "q": "u",
+  "link": "https://jobs.utah.gov/ui/Employer/EmployerHome.aspx",
+  "check": [
+   {
+    "url": "https://jobs.utah.gov/ui/Employer/EmployerHome.aspx"
+   }
+  ],
+  "ph": "801-526-9235"
+ },
+ {
+  "id": "UT-w",
+  "k": "UT",
+  "n": "Utah",
+  "q": "w",
+  "link": "https://tap.tax.utah.gov/TaxExpress/_/",
+  "check": [
+   {
+    "url": "https://tap.tax.utah.gov/TaxExpress/_/"
+   }
+  ]
+ },
+ {
+  "id": "VT-u",
+  "k": "VT",
+  "n": "Vermont",
+  "q": "u",
+  "link": "https://labor.vermont.gov/unemployment-insurance/ui-employers/",
+  "check": [
+   {
+    "url": "https://labor.vermont.gov/unemployment-insurance/ui-employers/"
+   }
+  ],
+  "ph": "802-828-4344"
+ },
+ {
+  "id": "VT-w",
+  "k": "VT",
+  "n": "Vermont",
+  "q": "w",
+  "link": "https://www.myvtax.vermont.gov/_/",
+  "check": [
+   {
+    "url": "https://www.myvtax.vermont.gov/_/"
+   }
+  ]
+ },
+ {
+  "id": "VA-u",
+  "k": "VA",
+  "n": "Virginia",
+  "q": "u",
+  "link": "https://employerselfservice.vec.virginia.gov/welcome",
+  "check": [
+   {
+    "url": "https://employerselfservice.vec.virginia.gov/welcome"
+   }
+  ],
+  "ph": "866-354-5579"
+ },
+ {
+  "id": "VA-w",
+  "k": "VA",
+  "n": "Virginia",
+  "q": "w",
+  "link": "https://www.tax.virginia.gov/register-business-virginia",
+  "check": [
+   {
+    "url": "https://www.tax.virginia.gov/register-business-virginia"
+   }
+  ]
+ },
+ {
+  "id": "WA-u",
+  "k": "WA",
+  "n": "Washington",
+  "q": "u",
+  "link": "https://secure.dor.wa.gov/home/Login",
+  "check": [
+   {
+    "url": "https://secure.dor.wa.gov/home/Login"
+   }
+  ],
+  "ph": "855-829-9243"
+ },
+ {
+  "id": "WV-wu",
+  "k": "WV",
+  "n": "West Virginia",
+  "q": "wu",
+  "link": "https://onestop.wv.gov/",
+  "check": [
+   {
+    "url": "https://onestop.wv.gov/"
+   }
+  ],
+  "ph": "304-558-2674"
+ },
+ {
+  "id": "WI-wu",
+  "k": "WI",
+  "n": "Wisconsin",
+  "q": "wu",
+  "link": "https://onestop.wi.gov/",
+  "check": [
+   {
+    "url": "https://onestop.wi.gov/"
+   }
+  ],
+  "ph": "608-261-6700"
+ },
+ {
+  "id": "WY-u",
+  "k": "WY",
+  "n": "Wyoming",
+  "q": "u",
+  "link": "https://wyui.wyo.gov/",
+  "check": [
+   {
+    "url": "https://wyui.wyo.gov/"
+   }
+  ],
+  "ph": "307-235-3217"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "v": 1,
+ "checked": "2026-12-31T14:39:00Z",
+ "now": [
+  {
+   "id": "AL-u",
+   "k": "AL",
+   "q": "u",
+   "s": "closed",
+   "d": "2026-12-31",
+   "t": "Alabama's unemployment sign-up page isn't opening. It only shows an error.",
+   "w": "If it can't wait, call the state's Status Unit at 334-954-4730 and ask how to sign up without the website.",
+   "l": "https://workforce.alabama.gov/employers/"
+  },
+  {
+   "id": "CT-u",
+   "k": "CT",
+   "q": "u",
+   "s": "closed",
+   "d": "2026-12-13",
+   "t": "ReEmployCT, Connecticut's unemployment site, is closed after a cyberattack. Employers can't get into their accounts, and the state hasn't given a reopening date.",
+   "w": "Call the state's Tax Division at 860-263-6550. Withholding and paid leave are on other sites.",
+   "l": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+   "n": "2026-12-30"
+  },
+  {
+   "id": "KS-u",
+   "k": "KS",
+   "q": "u",
+   "s": "closed",
+   "d": "2026-12-08",
+   "t": "Kansas's unemployment system is offline after a cyberattack. The state isn't opening new employer accounts at all right now, on paper or online.",
+   "w": "Keep the payroll records and sign up when it reopens. For questions, call 785-296-5027 or email KDOL.UITax@ks.gov. Withholding is on another site.",
+   "l": "https://www.dol.ks.gov/unemployment/faq"
+  },
+  {
+   "id": "ME-u",
+   "k": "ME",
+   "q": "u",
+   "s": "closed",
+   "d": "2026-12-14",
+   "t": "ReEmployME, Maine's unemployment site, is closed after a cyberattack. The state hasn't given a reopening date.",
+   "w": "Send the paper form by fax to 207-287-3733, or by mail. Withholding and paid leave are on other sites, and those are open.",
+   "l": "https://www.maine.gov/labor/reemployme/",
+   "n": "2026-12-29"
+  },
+  {
+   "id": "MD-b",
+   "k": "MD",
+   "q": "u",
+   "s": "part",
+   "d": "2026-12-08",
+   "t": "BEACON, Maryland's unemployment site, is offline after a cyberattack, and the state can't look up employer accounts.",
+   "w": "You can still apply, because the registration form is on a different site. The unemployment number may take longer than usual. The employer line is 410-949-0033.",
+   "l": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+   "n": "2026-12-26"
+  },
+  {
+   "id": "MS-u",
+   "k": "MS",
+   "q": "u",
+   "s": "closed",
+   "d": "2026-12-13",
+   "t": "Mississippi's unemployment tax site is offline after a cyberattack. The state hasn't given a reopening date.",
+   "w": "Employers can call 601-493-9427. Withholding is on another site.",
+   "l": "https://www.mdes.ms.gov/important-update"
+  },
+  {
+   "id": "MO-b",
+   "k": "MO",
+   "q": "u",
+   "s": "part",
+   "d": "2026-12-10",
+   "t": "Missouri switched off new online sign-ups on UInteract, its unemployment site, after an attempted break-in.",
+   "w": "A new business can still sign up for both taxes on the regular page. If the company already has a Missouri tax account and only needs unemployment, call 573-751-1995.",
+   "l": "https://labor.mo.gov/news/press-releases/update-unemployment-insurance-application-uinteract",
+   "n": "2026-12-14"
+  },
+  {
+   "id": "TX-u",
+   "k": "TX",
+   "q": "u",
+   "s": "closed",
+   "d": "2026-12-04",
+   "t": "The Texas Workforce Commission took its unemployment tax sites offline after a cyberattack. The sign-up button leads to a maintenance page.",
+   "w": "Call 866-274-1722. The state says employers get extra time on deadlines since December 4.",
+   "l": "https://www.twc.texas.gov/system-maintenance"
+  }
+ ],
+ "log": [
+  {
+   "id": "GA-u-open-2026-12-21",
+   "k": "GA",
+   "q": "u",
+   "s": "open",
+   "d": "2026-12-21",
+   "t": "Georgia's employer portal is open again. The state had taken it offline the week before to check it after the attacks on other states.",
+   "l": "https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online"
+  }
+ ],
+ "skip": []
+}
