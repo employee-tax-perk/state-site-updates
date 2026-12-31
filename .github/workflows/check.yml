@@ -1,0 +1,31 @@
+name: Check the state sites
+
+on:
+  schedule:
+    # 8:41 AM, 11:11 AM and 2:41 PM Eastern on workdays (an hour later in summer)
+    - cron: '41 13 * * 1-5'
+    - cron: '11 16 * * 1-5'
+    - cron: '41 19 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Open every sign-up page
+        run: python3 check.py
+      - name: Save the results
+        run: |
+          git config user.name "state-site-check"
+          git config user.email "actions@users.noreply.github.com"
+          git add updates.json state.json
+          git commit -m "Checked $(TZ=America/New_York date '+%b %-d, %-I:%M %p')"
+          git pull --rebase
+          git push
