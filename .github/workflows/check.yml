@@ -6,6 +6,7 @@ on:
     - cron: '41 13 * * 1-5'
     - cron: '11 16 * * 1-5'
     - cron: '41 19 * * 1-5'
+    - cron: '29,44 20 * * 4'  # today only, to see that the schedule starts by itself
   workflow_dispatch:
 
 permissions:
